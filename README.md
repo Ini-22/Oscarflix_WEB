@@ -143,7 +143,5 @@ Páginas oficiales de la Academia:
 
 ## Despliegue en Vercel
 
-1. Sube el repositorio a GitHub.
-2. Importa el repositorio desde https://vercel.com.
-3. Mantén los comandos de build predeterminados.
-4. Copia la URL pública de producción y añádela aquí: `URL DE PRODUCCIÓN: pendiente de despliegue` ← sustituir por la URL real de Vercel.
+**URL DE PRODUCCIÓN:** https://oscarflix-web.vercel.app/
+
